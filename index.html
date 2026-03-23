@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Async Weather Tracker</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+
+  <body>
+    <div class="wrap">
+      <header>
+        <div class="eyebrow">Real-time data · OpenWeather API</div>
+        <h1>🌤 Async Weather Tracker</h1>
+      </header>
+
+      <div class="search-bar">
+        <input
+          id="cityInput"
+          placeholder="Search any city…"
+          autocomplete="off"
+        />
+        <button id="searchBtn">Search</button>
+      </div>
+
+      <div class="unit-toggle">
+        <button class="unit-btn active" data-unit="metric">°C Metric</button>
+        <button class="unit-btn" data-unit="imperial">°F Imperial</button>
+      </div>
+
+      <div class="grid">
+        <div class="card">
+          <div class="card-title">Search History</div>
+          <div class="history-list" id="historyList"></div>
+          <button class="clear-all" id="clearAll">Clear All History</button>
+        </div>
+
+        <div class="card" id="weatherCard">
+          <div class="card-title">Weather Info</div>
+          <div class="placeholder" id="placeholder">
+            <div class="placeholder-icon">🌍</div>
+            <p>Search a city to see weather</p>
+          </div>
+          <div id="weatherContent" style="display: none"></div>
+        </div>
+      </div>
+
+      <div class="compare-section">
+        <div class="card">
+          <div class="card-title">Compare Cities</div>
+          <div class="compare-bar">
+            <input
+              id="compareInput"
+              placeholder="Add a city to compare…"
+              autocomplete="off"
+            />
+            <button id="compareBtn">+ Add</button>
+          </div>
+          <div class="compare-grid" id="compareGrid"></div>
+        </div>
+      </div>
+      <br>
+      <br>
+      <br>
+      <hr>
+      <br>
+      <center><footer>Made By Rohit</footer></center>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
